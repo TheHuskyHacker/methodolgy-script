@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 #=============================================================================
 #  🐺 The Husky Hacker — Methodology
-#  "If you're not enumerating, you're just guessing." — TheHuskyHacker
-#  Based on PEN-200 / OSCP Courseware
+#  "I don't know what I'm doing..." — TheHuskyHacker
 #  Author: Aaron Gaddis (@TheHuskyHacker)
 #  https://github.com/TheHuskyHacker
 #=============================================================================
